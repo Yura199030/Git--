@@ -1,0 +1,17 @@
+Задание4
+def avg_hw_by_course(students, course):
+    """Средняя оценка за ДЗ по всем студентам в рамках курса."""
+    all_grades = []
+    for student in students:
+        if course in student.grades:
+            all_grades.extend(student.grades[course])
+    return sum(all_grades) / len(all_grades) if all_grades else 0.0
+
+
+def avg_lecture_by_course(lecturers, course):
+    """Средняя оценка за лекции всех лекторов в рамках курса."""
+    all_grades = []
+    for lecturer in lecturers:
+        if course in lecturer.grades:
+            all_grades.extend(lecturer.grades[course])
+    return sum(all_grades) / len(all_grades) if all_grades else 0.0
